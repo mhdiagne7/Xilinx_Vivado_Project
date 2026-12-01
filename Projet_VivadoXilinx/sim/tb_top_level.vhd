@@ -5,10 +5,10 @@
 -- A chaque message complet (retour chariot recu), il compare le message
 -- a l'etat des feux affiche a ce moment-la (MSTL / SSTL).
 -- Scenario :
---  1) reset : « Mg_Sr » ;
---  2) appui sur BTNC : « My_Sr », « Mr_Sg », « Mr_Sy », puis « Mg_Sr » ;
+--  1) reset : "Mg_Sr" ;
+--  2) appui sur BTNC : "My_Sr", "Mr_Sg", "Mr_Sy", puis "Mg_Sr" ;
 --  3) le PC envoie 'x' (mode inverse) puis nouvel appui : les messages
---     arrivent a l'envers (« rS_yM », « gS_rM », « yS_rM », « rS_gM »).
+--     arrivent a l'envers ("rS_yM", "gS_rM", "yS_rM", "rS_gM").
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
@@ -117,7 +117,7 @@ begin
         -- 1) Message apres le reset
         wait until nb_messages = 1 for 5 ms;
         if nb_messages /= 1 or MSTL /= "001" then
-            report "ERREUR : pas de « Mg_Sr » apres le reset" severity error;
+            report "ERREUR : pas de 'Mg_Sr' apres le reset" severity error;
             erreurs <= erreurs + 1;
         end if;
 

@@ -10,7 +10,7 @@
 --  4) erreur de depassement : deux octets recus sans lire RDR -> OE = 1 ;
 --  5) decodeur : une ecriture a l'adresse 01 ne change rien, et sans
 --     UARTSelect le bus de sortie vaut 00 ;
---  6) erreur de trame : une trame venant du « PC » avec un arret a 0 -> FE = 1.
+--  6) erreur de trame : une trame venant du "PC" avec un arret a 0 -> FE = 1.
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
@@ -156,7 +156,7 @@ begin
         verifie(DonneesSortie = x"00", "bus de sortie different de 00 sans UARTSelect");
         RW <= '0';
 
-        -- 6) Erreur de trame : le « PC » envoie 'K' avec un arret a 0
+        -- 6) Erreur de trame : le "PC" envoie 'K' avec un arret a 0
         Bouclage <= false;
         wait for 50 us;
         RxD_PC <= '0'; wait for BIT_PC;

@@ -2,9 +2,9 @@
 -- Le banc d'essai fournit l'etat des feux et joue le role du PC : il decode
 -- les trames sur TxD (lecture au milieu de chaque bit) et envoie des
 -- caracteres sur RxD. Verifie :
---  1) apres le reset : message « Mg_Sr » + retour chariot (etat A) ;
---  2) A -> B -> C -> D : « My_Sr », « Mr_Sg », « Mr_Sy » ;
---  3) le PC envoie 'x' : mode inverse ; D -> A donne « rS_gM » ;
+--  1) apres le reset : message "Mg_Sr" + retour chariot (etat A) ;
+--  2) A -> B -> C -> D : "My_Sr", "Mr_Sg", "Mr_Sy" ;
+--  3) le PC envoie 'x' : mode inverse ; D -> A donne "rS_gM" ;
 --  4) deux changements d'etat rapproches pendant un envoi : le message en
 --     cours se termine, puis le message du nouvel etat est envoye.
 library IEEE;
@@ -149,10 +149,10 @@ begin
         pc_envoie(x"78");                         -- retour au mode normal
         wait for 50 us;
 
-        -- Deux changements rapproches : C arrive pendant l'envoi de « My_Sr »
+        -- Deux changements rapproches : C arrive pendant l'envoi de "My_Sr"
         n0 := nb_recus;
         EtatFeux <= "01";
-        wait for 300 us;                          -- envoi de « My_Sr » en cours
+        wait for 300 us;                          -- envoi de "My_Sr" en cours
         EtatFeux <= "11";
         attendre_message(MSG_B, "My_Sr (envoi termine malgre le changement)", n0);
         attendre_message(MSG_C, "Mr_Sg (nouvel etat apres l'envoi)", n0 + 6);

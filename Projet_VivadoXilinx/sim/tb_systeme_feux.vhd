@@ -2,7 +2,7 @@
 -- (validations d'horloge et sortie Etat). Le banc d'essai produit En1Hz
 -- (une impulsion toutes les 1 us : 1 s = 1 us) et En100Hz (toutes les
 -- 100 ns). MSC = 3, SSC = 2.
--- Verifie la sequence des etats et leur duree en « secondes » :
+-- Verifie la sequence des etats et leur duree en "secondes" :
 --   A (Etat 00, MS vert) tant qu'il n'y a pas de voiture ;
 --   appui bref sur le capteur -> B (01) 3 s -> C (11) SSC + 1 = 3 s
 --   -> D (10) 2 s -> A ; le compteur affiche 0..3 pendant le vert MS.

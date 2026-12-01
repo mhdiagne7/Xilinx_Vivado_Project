@@ -1,6 +1,6 @@
 -- Table des messages de debogage, combinatoire (portes ET-OU), structurel.
 -- Etat des feux (codage du Lab 3) et message de 6 octets (ASCII) :
---   A = 00 : « Mg_Sr »   B = 01 : « My_Sr »   C = 11 : « Mr_Sg »   D = 10 : « Mr_Sy »
+--   A = 00 : "Mg_Sr"   B = 01 : "My_Sr"   C = 11 : "Mr_Sg"   D = 10 : "Mr_Sy"
 --   suivis du retour chariot (0D).
 -- Position du caractere (Indice) : 0 'M' (4D), 1 couleur MS, 2 '_' (5F),
 -- 3 'S' (53), 4 couleur SS, 5 retour chariot.
@@ -8,7 +8,7 @@
 --   couleur MS = g en A, y en B, r en C et D (y1 = 1)
 --   couleur SS = r en A et B (y1 = 0), g en C, y en D
 -- Mode inverse (Inverse = 1) : les 5 caracteres sont envoyes a l'envers
--- (ex. « rS_gM »), le retour chariot reste a la fin.
+-- (ex. "rS_gM"), le retour chariot reste a la fin.
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 

@@ -5,7 +5,7 @@
 -- N bascules enARdFF_2 et un incrementeur de N demi-additionneurs ;
 -- pour chaque bit : D = (C + 1).RAZ', validation = Inc + RAZ.
 -- Utilise pour les compteurs de bits de l'emetteur et du recepteur, le
--- compteur de suréchantillonnage du recepteur et l'indice de caractere.
+-- compteur de surechantillonnage du recepteur et l'indice de caractere.
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 

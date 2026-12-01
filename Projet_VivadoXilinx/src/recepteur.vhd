@@ -53,7 +53,7 @@ architecture structurel of recepteur is
 
     signal Repos, ReposB, Depart, DepartB, Donnees, DonneesB : STD_LOGIC;
     signal ReposN, nReposN, DepartN, DonneesN                : STD_LOGIC;
-    signal Ct1        : STD_LOGIC_VECTOR(2 downto 0);   -- suréchantillonnage
+    signal Ct1        : STD_LOGIC_VECTOR(2 downto 0);   -- surechantillonnage
     signal Ct2        : STD_LOGIC_VECTOR(3 downto 0);   -- bits recus
     signal C3, C7, C8 : STD_LOGIC;
     signal RAZ1, Inc1, Decaler, Charge : STD_LOGIC;

@@ -1,7 +1,7 @@
 -- UART complet (figure 3 de l'enonce), structurel :
 -- decodeur d'adresse + registres et IRQ + generateur de baud + emetteur +
 -- recepteur (avec synchroniseur sur RxD).
--- Interface avec le « microcontroleur » (FSM UART) : UARTSelect, ADDR, RW,
+-- Interface avec le "microcontroleur" (FSM UART) : UARTSelect, ADDR, RW,
 -- DonneesEntree (ecriture), DonneesSortie (lecture) et IRQ.
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
