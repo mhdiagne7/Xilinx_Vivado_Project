@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_level_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_top_level" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="26300 us"></ZoomEndTime>
+      <Cursor1Time time="0.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="170"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="15" />
+   <wvobject fp_name="/tb_top_level/GClock" type="logic">
+      <obj_property name="ElementShortName">GClock</obj_property>
+      <obj_property name="ObjectShortName">GClock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/GReset" type="logic">
+      <obj_property name="ElementShortName">GReset</obj_property>
+      <obj_property name="ObjectShortName">GReset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/SSCS" type="logic">
+      <obj_property name="ElementShortName">SSCS</obj_property>
+      <obj_property name="ObjectShortName">SSCS</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/SW1" type="array">
+      <obj_property name="ElementShortName">SW1[3:0]</obj_property>
+      <obj_property name="ObjectShortName">SW1[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/SW2" type="array">
+      <obj_property name="ElementShortName">SW2[3:0]</obj_property>
+      <obj_property name="ObjectShortName">SW2[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/UUT/Etat" type="array">
+      <obj_property name="ElementShortName">Etat[1:0]</obj_property>
+      <obj_property name="ObjectShortName">Etat[1:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/MSTL" type="array">
+      <obj_property name="ElementShortName">MSTL[2:0]</obj_property>
+      <obj_property name="ObjectShortName">MSTL[2:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/SSTL" type="array">
+      <obj_property name="ElementShortName">SSTL[2:0]</obj_property>
+      <obj_property name="ObjectShortName">SSTL[2:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/UUT/Compteur" type="array">
+      <obj_property name="ElementShortName">Compteur[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Compteur[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/UUT/IRQ" type="logic">
+      <obj_property name="ElementShortName">IRQ</obj_property>
+      <obj_property name="ObjectShortName">IRQ</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/UUT/EtatFsm" type="array">
+      <obj_property name="ElementShortName">EtatFsm[6:0]</obj_property>
+      <obj_property name="ObjectShortName">EtatFsm[6:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/UUT/Inverse" type="logic">
+      <obj_property name="ElementShortName">Inverse</obj_property>
+      <obj_property name="ObjectShortName">Inverse</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/TxD" type="logic">
+      <obj_property name="ElementShortName">TxD</obj_property>
+      <obj_property name="ObjectShortName">TxD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/RxD" type="logic">
+      <obj_property name="ElementShortName">RxD</obj_property>
+      <obj_property name="ObjectShortName">RxD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_level/Recu" type="array">
+      <obj_property name="ElementShortName">Recu[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Recu[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+</wave_config>
